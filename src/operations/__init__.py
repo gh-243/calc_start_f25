@@ -1,10 +1,5 @@
-def addition(a, b):
-    return a + b
+"""Expose calculator operations at the package level."""
 
+from src.main import addition, division, multiplication, subtraction
 
-def subtraction(a, b):
-    return a - b
-
-
-def multiply(a, b):
-    return a * b
+__all__ = ["addition", "division", "multiplication", "subtraction"]
